@@ -17,5 +17,4 @@ MarkDownとは別にTextile　が選べるところ見ると、２つは別物�
 * 写真をリンクではなく、そのままこのページに表示させるには？
 * 写真をこのGitHubにおくには？
 
-# ちょっとお試し
-* ~~取り消し線~~
+# [ちょっとお試し](https://github.com/miyukin/tamagopiyo/wiki/%E7%8C%AB%E3%81%AE%E5%AE%9F%E9%A8%93%E9%A0%81)
